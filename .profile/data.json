@@ -1,5 +1,5 @@
 {
- "key": "b05873a4",
+ "key": "416802e5",
  "stars": 3,
  "contributions": 81,
  "repos": 12,
@@ -7,31 +7,31 @@
  "languages": [
   [
    "Python",
-   204206
+   276763
+  ],
+  [
+   "QML",
+   71520
   ],
   [
    "Astro",
-   24713
+   60561
   ],
   [
-   "Kotlin",
-   14129
-  ],
-  [
-   "CSS",
-   7268
-  ],
-  [
-   "TypeScript",
-   6326
-  ],
-  [
-   "C",
-   3085
+   "Nix",
+   44752
   ],
   [
    "JavaScript",
-   2403
+   40666
+  ],
+  [
+   "CSS",
+   39184
+  ],
+  [
+   "TypeScript",
+   18516
   ]
  ],
  "days": [
@@ -149,7 +149,7 @@
  ],
  "streak": {
   "current": 2,
-  "longest": 4
+  "longest": 2
  },
  "pins": [
   {
