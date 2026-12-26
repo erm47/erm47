@@ -42,11 +42,11 @@
     "items": [
       {
         "icon": "person",
-        "label": "Full Stack "
+        "label": "Full Stack"
       },
       {
         "icon": "brand:opencode",
-        "label": "Mostly with ai"
+        "label": "Mostly with AI"
       },
       {
         "icon": "palette",
@@ -94,8 +94,8 @@
             "label": "GitHub Actions"
           },
           {
-            "icon": "brand:github",
-            "label": "Openchamber"
+            "icon": "brand:openchamber",
+            "label": "OpenChamber"
           },
           {
             "icon": "brand:imagetoolbox",
@@ -103,7 +103,7 @@
           },
           {
             "icon": "brand:nixos",
-            "label": "nix"
+            "label": "Nix package manager"
           }
         ]
       }

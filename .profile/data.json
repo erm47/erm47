@@ -1,0 +1,289 @@
+{
+ "key": "1d78856b",
+ "stars": 3,
+ "contributions": 80,
+ "repos": 12,
+ "followers": 3,
+ "languages": [
+  [
+   "Python",
+   276763
+  ],
+  [
+   "QML",
+   71520
+  ],
+  [
+   "Astro",
+   60561
+  ],
+  [
+   "Nix",
+   44752
+  ],
+  [
+   "JavaScript",
+   40666
+  ],
+  [
+   "CSS",
+   39184
+  ],
+  [
+   "TypeScript",
+   18516
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 26,
+    "today": true
+   }
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 2
+ },
+ "pins": [
+  {
+   "name": "realme-note50-gki-susfs",
+   "url": "https://github.com/erm47/realme-note50-gki-susfs",
+   "text": "Realme Note 50 GKI 2.0 Kernel Builder with KernelSU, SUSFS & Enforcing SELinux",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "rmx3834_GSI_fixes",
+   "url": "https://github.com/erm47/rmx3834_GSI_fixes",
+   "text": "Realme Note 50 (RMX3834 / UMS9230) GSI Hardware Fixes: VoLTE/VoWiFi, linear brightness, 90Hz, and Magisk/KernelSU module",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "slssteam-aur",
+   "url": "https://github.com/erm47/slssteam-aur",
+   "text": "Arch Linux packaging for SLSsteam (Steam client mod) — PKGBUILD, not published on the AUR",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "rmx3834_GSI_fixes",
+   "url": "https://github.com/erm47/rmx3834_GSI_fixes",
+   "text": "Realme Note 50 (RMX3834 / UMS9230) GSI Hardware Fixes: VoLTE/VoWiFi, linear brightness, 90Hz, and Magisk/KernelSU module",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "realme-note50-gki-susfs",
+   "url": "https://github.com/erm47/realme-note50-gki-susfs",
+   "text": "Realme Note 50 GKI 2.0 Kernel Builder with KernelSU, SUSFS & Enforcing SELinux",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "erm47",
+   "url": "https://github.com/erm47/erm47",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "android_device_realme_RMX3834",
+   "url": "https://github.com/erm47/android_device_realme_RMX3834",
+   "text": "OrangeFox Recovery (fox_12.1) device tree for Realme Note 50 / RMX3834 (ums9230_hulk), structured for future crDroid full-ROM reuse",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "morphe_patches",
+   "url": "https://github.com/erm47/morphe_patches",
+   "text": "morphe patches for my apps",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "undertalemodtool-avalonia-genouka-bin-aur",
+   "url": "https://github.com/erm47/undertalemodtool-avalonia-genouka-bin-aur",
+   "text": "Arch Linux packaging for the prebuilt Genouka Avalonia build of UndertaleModTool (not published on the AUR yet)",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": [
+    "archlinux",
+    "aur",
+    "packaging",
+    "undertalemodtool"
+   ]
+  },
+  {
+   "name": "opensidian-aur",
+   "url": "https://github.com/erm47/opensidian-aur",
+   "text": "AUR packaging for Opensidian (PKGBUILD + gated github-actions-deploy-aur workflow)",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "pairipcore-vm",
+   "url": "https://github.com/erm47/pairipcore-vm",
+   "text": "Research on the internal workings of Google's Play Integrity Protect Virtual Machine (VM) with tools for both disassembling and decompiling the bytecode.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ctf-dir",
+   "url": "https://github.com/erm47/ctf-dir",
+   "text": "A tool to quickly hop on CTF with an organized workspace. Built around my personal set-up.",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "wayfire-dotfiles",
+   "url": "https://github.com/erm47/wayfire-dotfiles",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "erm-profile",
+   "url": "https://github.com/erm47/erm-profile",
+   "text": "source code for my website.",
+   "fork": false,
+   "stars": 0,
+   "language": "Astro",
+   "topics": []
+  }
+ ]
+}
