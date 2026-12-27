@@ -1,13 +1,13 @@
 {
- "key": "3bc4f612",
+ "key": "bb8e71a1",
  "stars": 3,
- "contributions": 102,
- "repos": 12,
+ "contributions": 110,
+ "repos": 13,
  "followers": 3,
  "languages": [
   [
    "Python",
-   206921
+   154021
   ],
   [
    "Astro",
@@ -26,12 +26,12 @@
    6326
   ],
   [
-   "C",
-   3085
+   "Nix",
+   5888
   ],
   [
-   "JavaScript",
-   2403
+   "C",
+   3085
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 12,
+    "c": 20,
     "day": 27,
     "today": true
    },
@@ -134,7 +134,7 @@
    "text": "hulk-gki — custom Android GKI 2.0 kernel builds. Current branch realme-note50-gki-ksu: Realme Note 50 (RMX3834) KernelSU-Next + external SUSFS guard LKM.",
    "fork": false,
    "stars": 1,
-   "language": "Python",
+   "language": null,
    "topics": []
   },
   {
@@ -172,7 +172,16 @@
    "text": "hulk-gki — custom Android GKI 2.0 kernel builds. Current branch realme-note50-gki-ksu: Realme Note 50 (RMX3834) KernelSU-Next + external SUSFS guard LKM.",
    "fork": false,
    "stars": 1,
-   "language": "Python",
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "android-image-kitchen-nix",
+   "url": "https://github.com/erm47/android-image-kitchen-nix",
+   "text": "Nix flake for osm0sis Android Image Kitchen (AIK) v3.8",
+   "fork": false,
+   "stars": 0,
+   "language": "Nix",
    "topics": []
   },
   {
