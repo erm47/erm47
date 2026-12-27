@@ -8,7 +8,7 @@
 
 <a href="https://github.com/erm47/android_device_realme_RMX3834"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-android-device-realme-rmx3834-dark.svg"><img src="assets/project-android-device-realme-rmx3834-light.svg" width="49%" alt="android_device_realme_RMX3834"></picture></a>&nbsp;<a href="https://github.com/erm47/rmx3834_GSI_fixes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rmx3834-gsi-fixes-dark.svg"><img src="assets/project-rmx3834-gsi-fixes-light.svg" width="49%" alt="rmx3834_GSI_fixes"></picture></a>
 
-<a href="https://github.com/erm47/realme-note50-gki-susfs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-realme-note50-gki-susfs-dark.svg"><img src="assets/project-realme-note50-gki-susfs-light.svg" width="49%" alt="realme-note50-gki-susfs"></picture></a>&nbsp;<a href="https://github.com/erm47/ctf-dir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ctf-dir-dark.svg"><img src="assets/project-ctf-dir-light.svg" width="49%" alt="ctf-dir"></picture></a>
+<a href="https://github.com/erm47/hulk-gki"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hulk-gki-dark.svg"><img src="assets/project-hulk-gki-light.svg" width="49%" alt="hulk-gki"></picture></a>&nbsp;<a href="https://github.com/erm47/ctf-dir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ctf-dir-dark.svg"><img src="assets/project-ctf-dir-light.svg" width="49%" alt="ctf-dir"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

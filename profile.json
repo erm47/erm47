@@ -114,7 +114,7 @@
     "repos": [
       "android_device_realme_RMX3834",
       "rmx3834_GSI_fixes",
-      "realme-note50-gki-susfs",
+      "hulk-gki",
       "ctf-dir"
     ],
     "overrides": {},

@@ -1,37 +1,37 @@
 {
- "key": "a27bc0ae",
+ "key": "515a762c",
  "stars": 3,
- "contributions": 91,
+ "contributions": 101,
  "repos": 12,
  "followers": 3,
  "languages": [
   [
    "Python",
-   206921
+   279478
+  ],
+  [
+   "QML",
+   71520
   ],
   [
    "Astro",
-   24713
+   60561
   ],
   [
-   "Kotlin",
-   14129
-  ],
-  [
-   "CSS",
-   7268
-  ],
-  [
-   "TypeScript",
-   6326
-  ],
-  [
-   "C",
-   3085
+   "Nix",
+   44752
   ],
   [
    "JavaScript",
-   2403
+   40666
+  ],
+  [
+   "CSS",
+   39184
+  ],
+  [
+   "TypeScript",
+   18516
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 1,
+    "c": 11,
     "day": 27,
     "today": true
    },
@@ -125,13 +125,13 @@
  ],
  "streak": {
   "current": 3,
-  "longest": 4
+  "longest": 3
  },
  "pins": [
   {
-   "name": "realme-note50-gki-susfs",
-   "url": "https://github.com/erm47/realme-note50-gki-susfs",
-   "text": "Realme Note 50 GKI 2.0 Kernel Builder with KernelSU, SUSFS & Enforcing SELinux",
+   "name": "hulk-gki",
+   "url": "https://github.com/erm47/hulk-gki",
+   "text": "hulk-gki — custom Android GKI 2.0 kernel builds. Current branch realme-note50-gki-ksu: Realme Note 50 (RMX3834) KernelSU-Next + external SUSFS guard LKM.",
    "fork": false,
    "stars": 1,
    "language": "Python",
@@ -167,9 +167,9 @@
    "topics": []
   },
   {
-   "name": "realme-note50-gki-susfs",
-   "url": "https://github.com/erm47/realme-note50-gki-susfs",
-   "text": "Realme Note 50 GKI 2.0 Kernel Builder with KernelSU, SUSFS & Enforcing SELinux",
+   "name": "hulk-gki",
+   "url": "https://github.com/erm47/hulk-gki",
+   "text": "hulk-gki — custom Android GKI 2.0 kernel builds. Current branch realme-note50-gki-ksu: Realme Note 50 (RMX3834) KernelSU-Next + external SUSFS guard LKM.",
    "fork": false,
    "stars": 1,
    "language": "Python",

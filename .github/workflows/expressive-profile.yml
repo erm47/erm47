@@ -9,6 +9,7 @@ on:
       - profile.json
       - .profile/icons.json
       - .github/workflows/expressive-profile.yml
+      - .github/scripts/**
 
 permissions:
   contents: write
@@ -18,6 +19,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Keep renamed project repositories in sync
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: node .github/scripts/sync-project-repos.mjs
+
+      - name: Commit renamed project repositories
+        shell: bash
+        run: |
+          git add profile.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Sync renamed project repositories"
+            git push
+          fi
+
       - uses: metawka/expressive-profile@v1
         with:
           token: ${{ secrets.PROFILE_TOKEN || github.token }}
