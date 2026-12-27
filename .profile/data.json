@@ -1,8 +1,8 @@
 {
- "key": "12ad66a1",
+ "key": "d79db493",
  "stars": 3,
- "contributions": 111,
- "repos": 13,
+ "contributions": 113,
+ "repos": 15,
  "followers": 3,
  "languages": [
   [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 21,
+    "c": 23,
     "day": 27,
     "today": true
    },
@@ -173,6 +173,24 @@
    "fork": false,
    "stars": 1,
    "language": null,
+   "topics": []
+  },
+  {
+   "name": "susfs4ksu-for-lkm",
+   "url": "https://github.com/erm47/susfs4ksu-for-lkm",
+   "text": "SUSFS ported to a loadable kernel module (LKM) for GKI/CFI devices, loaded via KernelSU ksud",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "TWRP_RMX3834",
+   "url": "https://github.com/erm47/TWRP_RMX3834",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Makefile",
    "topics": []
   },
   {
