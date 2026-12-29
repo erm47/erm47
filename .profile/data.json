@@ -1,5 +1,5 @@
 {
- "key": "8e4824d4",
+ "key": "24a07902",
  "stars": 3,
  "contributions": 116,
  "repos": 15,
@@ -118,9 +118,13 @@
    {
     "c": 3,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -142,8 +146,8 @@
    "topics": []
   },
   {
-   "name": "rmx3834_GSI_fixes",
-   "url": "https://github.com/erm47/rmx3834_GSI_fixes",
+   "name": "android-treble-rmx3834",
+   "url": "https://github.com/erm47/android-treble-rmx3834",
    "text": "Realme Note 50 (RMX3834 / UMS9230) GSI Hardware Fixes: VoLTE/VoWiFi, linear brightness, 90Hz, and Magisk/KernelSU module",
    "fork": false,
    "stars": 1,
@@ -171,8 +175,8 @@
    "topics": []
   },
   {
-   "name": "rmx3834_GSI_fixes",
-   "url": "https://github.com/erm47/rmx3834_GSI_fixes",
+   "name": "android-treble-rmx3834",
+   "url": "https://github.com/erm47/android-treble-rmx3834",
    "text": "Realme Note 50 (RMX3834 / UMS9230) GSI Hardware Fixes: VoLTE/VoWiFi, linear brightness, 90Hz, and Magisk/KernelSU module",
    "fork": false,
    "stars": 1,
