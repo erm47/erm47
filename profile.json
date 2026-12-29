@@ -113,7 +113,7 @@
     "source": "manual",
     "repos": [
       "android_device_realme_RMX3834",
-      "rmx3834_GSI_fixes",
+      "android-treble-rmx3834",
       "hulk-gki",
       "ctf-dir"
     ],
